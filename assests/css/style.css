@@ -1,0 +1,38 @@
+body{
+    background-color: aliceblue;
+}
+.card{
+    background-color: antiquewhite;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all .4s ease;
+}
+
+.card-header,.card-footer{
+    background-color: rgb(132, 237, 237);
+}
+
+#cardcontainer .card:is(:hover,:active,:focus){
+    transform: scale(1.04);
+}
+
+
+
+.card-header h2{
+    height: 40px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.spinner{
+    position : fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, .75);
+}
