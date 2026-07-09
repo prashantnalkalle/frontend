@@ -7,7 +7,7 @@ const updateblog = document.getElementById('updateblog')
 const spinner = document.getElementById('spinner')
 
 
-let base_url = `http://localhost:5000`
+let base_url = `https://server-ebzy.onrender.com`
 
 let blogArr=[]
 function snackbar(msg,icon){
